@@ -3,3 +3,5 @@ dist/
 output/
 .vite/
 *.local
+.playwright-cli/
+direction-*.png
